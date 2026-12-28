@@ -57,16 +57,25 @@ Currently, I am looking for **internship / trainee opportunities** to gain real-
 
 ## 📂 Projects
 Selected academic and personal projects:
-### 🔹 FullStack-socialMedia-app (my practical project)
+### 🔹StudentBridge-fullStack web development project (my practical project)
+- The purpose of this project is to develop a web-based platform that helps students connect with each other, share information, discover events and find collaboration opportunities. Project in progress!
 - Frontend: React
 - Backend: Nodejs, Express, Rest CRUD
 - Backend, Frontend testing
 - Database: MongoDB
-- 🔗 Repo: https://github.com/Fari-panah/fullStack-socialMedia-app.git
+- 🔗 Repo: https://github.com/Fari-panah/StudentBridge.git
 
-### 🔹PawTracker (Studen team project)
+### 🔹PawTracker (Student team project)
 - an Android application designed to help dog owners monitor and improve their dog’s daily physical activity.
 - 🔗 Repo: https://github.com/Fari-panah/PawTracker.git
+
+### 🔹 Bakery E-commerce Web Application Project(practical project)
+- Full-stack web app using React, Node.js, Express, MongoDB
+- REST API with CRUD operations
+- Frontend developed with JavaScript and React components
+- Postman
+- GitHub used for version control
+- 🔗 Repo: https://github.com/Fari-panah/FMF-Bakery-me.git
   
 ### 🔹 Study Planner Application (Student Team Project)
 - JavaFX desktop application developed using MVC architecture
@@ -81,21 +90,12 @@ Selected academic and personal projects:
 - Version control and team collaboration using GitHub
 - 🔗 Repo: https://github.com/Fari-panah/SEP01_Project.git
 
-### 🔹 Bakery Web Application 
-- Full-stack web app using React, Node.js, Express, MongoDB
-- REST API with CRUD operations
-- Frontend developed with JavaScript and React components
-- Postman
-- GitHub used for version control
-- 🔗 Repo: https://github.com/Fari-panah/FMF-Bakery-me.git
-
 ### 🔹Flower Shop Website (Frontend Project)
 - Static website built using HTML & CSS
 - Product listing section for flowers with images, names, and prices
 - Navigation bar and page sections (home, products, contact/about)
 - CSS used for layout, styling, typography, and color themes
 - 🔗 Repo: https://github.com/Fari-panah/flowerShop.git
-
 
 ---
 
