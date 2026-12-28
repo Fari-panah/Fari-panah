@@ -116,7 +116,8 @@ Finland
 
 **University of Helsinki – MOOC.fi**  
 Full Stack Open *(Self-study)*  
-- React, Node.js, Express, REST APIs
+- Technologies: React, Node.js, Express, REST APIs, MongoDB, Zustand
+- [Certification link:](https://studies.cs.helsinki.fi/stats/api/certificate/fullstackopen/en/b1e866b235f155fcc0399264817f70a6) 
 - Studying in free time
 - 🔗 Repo: https://github.com/Fari-panah/modern-fullstack.git
 - 🔗 Repo: https://github.com/Fari-panah/openFullStack-Zustand.git
